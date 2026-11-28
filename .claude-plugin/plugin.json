@@ -1,0 +1,1 @@
+{ "name": "quiet-harness", "version": "0.1.0", "description": "Pass each repeated harness reminder whole once, then shorten or drop its repeats; a probe log records every injected attachment's type", "author": { "name": "Hesperus" }, "license": "MIT" }
